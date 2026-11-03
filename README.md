@@ -12,8 +12,7 @@
   💬 : <b>HTML, CSS, JavaScript, React, GSAP, Next.js</b><br>
   📫 : <b>sry.ongkh@gmail.com</b><br>
   👨‍💻 All of my projects are available at :<br>
-  <a href="https://sryongkh.github.io/portfolio/">https://sryongkh.github.io/portfolio/</a><br>
-  <a href="https://sirinya.vercel.app/">https://sirinya.vercel.app/</a>
+  <a href="https://sirinya.co/">sirinya.co</a>
 </p>
 
 <div align="center">
