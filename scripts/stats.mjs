@@ -14,6 +14,7 @@ async function load() {
   if (process.argv[2]) return JSON.parse(readFileSync(process.argv[2], "utf8")).data.user;
   const query = `query($login: String!, $repo: String!) {
     user(login: $login) {
+      followers { totalCount }
       repositories(ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) { totalCount }
       repository(name: $repo) { stargazerCount primaryLanguage { name } }
       contributionsCollection {
@@ -28,12 +29,7 @@ async function load() {
   });
   const body = await response.json();
   if (!response.ok || body.errors) throw new Error(JSON.stringify(body.errors ?? body));
-  // The profile page and the REST API agree on followers; GraphQL can count fewer.
-  const profile = await fetch(`https://api.github.com/users/${LOGIN}`, {
-    headers: { Authorization: `bearer ${process.env.GITHUB_TOKEN}` },
-  });
-  if (!profile.ok) throw new Error(`Followers request failed: ${profile.status}`);
-  return { ...body.data.user, followers: { totalCount: (await profile.json()).followers } };
+  return body.data.user;
 }
 
 const spacing = { head: -5, body: 0 };
