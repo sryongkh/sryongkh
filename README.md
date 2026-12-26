@@ -7,11 +7,9 @@
   </a>
 </p>
 
-I design website and dashboard interfaces in Figma, then build them as responsive websites with WordPress, Astro and Next.js. I also make graphics for digital campaigns.
+Hi!, I'm Sirinya Ongkhamhaeng. I design website and dashboard interfaces in Figma, then build them as responsive websites with WordPress, Astro and Next.js. I also make graphics for digital campaigns.
 
 **Open to full-time roles and freelance projects.** I’m based in Bangkok and can work remotely.
-
-สวัสดี ฉันชื่อสิรินยา องคำแหง ออกแบบ UI และพัฒนาเว็บไซต์
 
 <p align="center">
   <a href="https://www.sirinya.co"><img src="assets/btn-website.webp" width="133" alt="My website"></a>
