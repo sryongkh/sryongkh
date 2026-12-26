@@ -13,7 +13,7 @@
   <a href="https://github.com/sryongkh?tab=followers"><img src="assets/stats/followers-badge.svg" height="30" alt="Followers"></a>
 </p>
 
-<img src="assets/who-am-i.gif" align="left" width="320" alt="Pixel art of Sirinya sitting in a meadow with her laptop.">
+<img src="assets/who-am-i.gif" align="left" width="340" alt="Pixel art of Sirinya sitting in a meadow with her laptop.">
 
 <h3 align="center">Who am I?</h3>
 
