@@ -19,7 +19,6 @@ I design website and dashboard interfaces in Figma, then build them as responsiv
   <a href="mailto:sry.ongkh@gmail.com"><img src="assets/btn-email.webp" width="133" alt="Email me"></a>
   <a href="https://linkedin.com/in/sry-tn"><img src="assets/btn-linkedin.webp" width="133" alt="LinkedIn"></a>
   <a href="https://www.behance.net/sirinyaongkham"><img src="assets/btn-behance.webp" width="133" alt="Behance"></a>
-  <a href="https://www.sirinya.co/th"><img src="assets/btn-thai.webp" width="133" alt="ดูเว็บภาษาไทย"></a>
 </p>
 
 ## <img src="assets/icon-folder.gif" width="34" align="top" alt=""> Websites I’ve built
