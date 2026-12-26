@@ -1,85 +1,46 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/l3978y5HqiEtqupiM/giphy.gif" alt="GIF">
-
-  <h1>Hi 👋, I'm Sirinya</h1>
-  <h3>Designer and Developer from Thailand.</h3>
-
-  <img src="https://komarev.com/ghpvc/?username=sryongkh&label=Profile%20views&color=0e75b6&style=flat" alt="sryongkh" />
-</div>
-
 <p align="center">
-  🖥 I’m currently learning <b>Dart, Vue.js, Next.js, Angular, and CSS</b><br>
-  💬 : <b>HTML, CSS, JavaScript, React, GSAP, Next.js</b><br>
-  📫 : <b>sry.ongkh@gmail.com</b><br>
-  👨‍💻 All of my projects are available at :<br>
-  <a href="https://sirinya.co/">sirinya.co</a>
-</p>
-
-<div align="center">
-<a href="https://linkedin.com/in/sry-tn" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="https://github.com/sryongkh" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="mailto:sry.ongkh@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/sry-tn" target="blank">
-    <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/linked-in-alt.svg" alt="sry-tn" height="30" width="40" />
-  </a>
-  <a href="https://www.behance.net/sirinyaongkham" target="blank">
-    <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/behance.svg" alt="sirinyaongkham" height="30" width="40" />
-  </a>
-  <a href="https://dev.to/sryongkh" target="blank">
-    <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/devto.svg" alt="sryongkh" height="30" width="40" />
-  </a>
-  <a href="https://www.codechef.com/users/sryongkh" target="blank">
-    <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/codechef.svg" alt="sryongkh" height="30" width="40" />
+  <a href="https://www.sirinya.co">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/banner-mobile.gif">
+      <img src="assets/banner.gif" width="100%" alt="Pixel art of Sirinya with her laptop under a fruit tree, next to a white cat. Text: Hi, I’m Sirinya, Design Engineer and Front-End Developer, Bangkok, Thailand.">
+    </picture>
   </a>
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Other/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Testing/cypress.svg" alt="Cypress" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/photoshop-line.svg" alt="Photoshop" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/adobe_illustrator-icon%20(1).svg" alt="Adobe Illustrator" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/adobe-xd.svg" alt="Adobe-Xd" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Static/nextjs-2.svg" alt="Nextjs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/mongodb-original-wordmark.svg" alt="Mongodb" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/mysql-original-wordmark.svg" alt="Mysql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/tailwindcss-icon.svg" alt="Tailwindcss" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/html5-original-wordmark.svg" alt="HTML" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/css3-original-wordmark.svg" alt="Css" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/javascript-original.svg" alt="Javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/typescript-original.svg" alt="Typescript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/php-original.svg" alt="PHP" width="40" height="40"/>
-</p>
+I design website and dashboard interfaces in Figma, then build them as responsive websites with WordPress, Astro and Next.js. I also make graphics for digital campaigns.
 
-<h3 align="center">Statistics</h3>
-<div align="center">
-  <a href="https://github.com/sryongkh">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sryongkh&theme=2077" height="180em" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sryongkh&theme=2077" height="180em" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sryongkh&theme=2077" height="180em" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sryongkh&theme=2077" height="180em" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sryongkh&theme=2077" height="180em" />
-  </a>
-</div>
+**Open to full-time roles and freelance projects.** I’m based in Bangkok and can work remotely.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+สวัสดี ฉันชื่อสิรินยา องคำแหง ออกแบบ UI และพัฒนาเว็บไซต์
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjZ2MnA1NDA2d2lkNTZwNHF0eTYwdGplNTFyZXRjY2c3bjBpb3V1dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9LZTcawH3mc8V2oUqk/giphy.gif" />
+  <a href="https://www.sirinya.co"><img src="assets/btn-website.webp" width="133" alt="My website"></a>
+  <a href="https://www.sirinya.co/resume"><img src="assets/btn-resume.webp" width="133" alt="Résumé"></a>
+  <a href="mailto:sry.ongkh@gmail.com"><img src="assets/btn-email.webp" width="133" alt="Email me"></a>
+  <a href="https://linkedin.com/in/sry-tn"><img src="assets/btn-linkedin.webp" width="133" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/sirinyaongkham"><img src="assets/btn-behance.webp" width="133" alt="Behance"></a>
+  <a href="https://www.sirinya.co/th"><img src="assets/btn-thai.webp" width="133" alt="ดูเว็บภาษาไทย"></a>
 </p>
+
+## <img src="assets/icon-folder.gif" width="34" align="top" alt=""> Websites I’ve built
+
+<p align="center">
+  <a href="https://colorceil-react.vercel.app/"><img src="assets/work-colorceil.webp" width="412" alt="COLORceil, a personal project: find and build five-color palettes, with live HEX and RGB editing. Made with Angular, TypeScript, Express and MongoDB. Open the app."></a>
+  <a href="https://www.cybericestudio.com/ah-1"><img src="assets/work-adhub.webp" width="412" alt="Adhub Marketplace: an advertising marketplace. I designed the UI and built the front end, with Figma, Astro.js and Tailwind CSS. Visit website."></a>
+  <a href="https://blueventureact.com/th/"><img src="assets/work-blueventure.webp" width="412" alt="Blueventure Actuarial: a corporate website I designed in Figma and built in WordPress. Visit website."></a>
+  <a href="https://cybericestudio.com/ci1/"><img src="assets/work-ci1.webp" width="412" alt="CI-1: a game website with a wide illustrated landscape. I built the front end with Astro.js, HTML, CSS and JavaScript. Visit website."></a>
+</p>
+
+**Case study:** [Vietnam Yokorei](https://www.sirinya.co/work/vietnam-yokorei), a UI redesign of every page of a corporate website.
+
+More on my site: [all projects](https://www.sirinya.co/work) · [UI designs in Figma](https://www.sirinya.co/figma) · [gallery](https://www.sirinya.co/gallery)
+
+## <img src="assets/icon-terminal.gif" width="34" align="top" alt=""> Code you can read here
+
+- **[colorceil-react](https://github.com/sryongkh/colorceil-react)**: the code behind COLORceil. Start with [the Express API](https://github.com/sryongkh/colorceil-react/tree/main/src/server) for sign-in and palette ownership, or [the tests](https://github.com/sryongkh/colorceil-react/tree/main/tests), which cover units, the API and browser flows.
+- **[eraf-web](https://github.com/sryongkh/eraf-web)**: a photography website concept in HTML, CSS and JavaScript. It has a GSAP scroll intro, and the gallery still works without JavaScript. [Live page](https://sryongkh.github.io/eraf-web/)
+- **[oakland-web](https://github.com/sryongkh/oakland-web)**: an existing design turned into responsive pages, with page transitions in GSAP and Barba.js. [Live page](https://sryongkh.github.io/oakland-web/)
+
+## <img src="assets/icon-artwork.gif" width="34" align="top" alt=""> Tools
+
+Figma, Photoshop, Illustrator, Canva · HTML, CSS, JavaScript, TypeScript, WordPress, Astro, Next.js · Premiere Pro, CapCut
